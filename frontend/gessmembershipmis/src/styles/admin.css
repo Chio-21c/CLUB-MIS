@@ -1,0 +1,250 @@
+
+.approvals-page {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.approvals-page h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.approvals-page section {
+  margin-bottom: 30px;
+}
+
+.approvals-list {
+  list-style: none;
+  padding: 0;
+}
+
+.approval-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.approval-actions button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.approval-actions button:first-child {
+  background: #1abc9c;
+  color: white;
+}
+
+.approval-actions button:last-child {
+  background: #e74c3c;
+  color: white;
+}
+
+.approval-actions button:hover {
+  opacity: 0.85;
+}
+.approvals-page {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.approvals-page h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.approvals-page section {
+  margin-bottom: 40px;
+}
+
+.approvals-table {
+  width: 100%;
+  border-collapse: collapse; /* ✅ Excel-like grid */
+}
+
+.approvals-table th,
+.approvals-table td {
+  border: 1px solid #ccc; /* ✅ grid lines */
+  padding: 10px;
+  text-align: left;
+}
+
+.approvals-table th {
+  background: #f4f6f8;
+  font-weight: bold;
+}
+
+.approvals-table tr:nth-child(even) {
+  background: #fafafa; /* subtle row striping */
+}
+
+.approvals-table button {
+  margin-right: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.approvals-table button:first-child {
+  background: #1abc9c;
+  color: white;
+}
+
+.approvals-table button:last-child {
+  background: #e74c3c;
+  color: white;
+}
+
+.approvals-table button:hover {
+  opacity: 0.85;
+}
+
+.announcements-page {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.announcement-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.announcement-form input,
+.announcement-form textarea,
+.announcement-form select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.announcement-form button {
+  background: #1abc9c;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.announcement-form button:hover {
+  background: #16a085;
+}
+
+.announcement-list {
+  display: grid;
+  gap: 15px;
+}
+
+.announcement-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reports-table th,
+.reports-table td {
+  border: 1px solid #cfd7df;
+  padding: 10px;
+  text-align: left;
+}
+
+.reports-table th {
+  background: #f4f6f8;
+  font-weight: 600;
+}
+
+.reports-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/*club designs*/
+.club-form {
+  background: #f9f9f9;          /* softer neutral background */
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 30px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.club-form h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.club-form input,
+.club-form textarea,
+.club-form select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+  transition: border-color 0.2s ease;
+}
+
+.club-form input:focus,
+.club-form textarea:focus,
+.club-form select:focus {
+  border-color: #1abc9c;        /* highlight on focus */
+  outline: none;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.form-actions button {
+  min-width: 130px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.form-actions button[type="submit"] {
+  background: #1abc9c;
+  color: #fff;
+}
+
+.form-actions button[type="submit"]:hover {
+  background: #16a085;
+}
+
+.form-actions button[type="button"] {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.form-actions button[type="button"]:hover {
+  background: #c0392b;
+}

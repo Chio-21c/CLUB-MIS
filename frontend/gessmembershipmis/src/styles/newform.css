@@ -1,0 +1,175 @@
+/* Container */
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+/* Toggle buttons */
+button {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin-right: 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Form styling */
+form {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  max-width: 500px;
+}
+
+form h2 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  color: #34495e;
+}
+
+form input,
+form select {
+  display: block;
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid #bdc3c7;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+form input:focus,
+form select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 4px rgba(52,152,219,0.4);
+}
+
+form button[type="submit"] {
+  background: #27ae60;
+}
+
+form button[type="submit"]:hover {
+  background: #1e8449;
+}
+
+/* Table styling for list */
+h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  color: #2c3e50;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+table th,
+table td {
+  padding: 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+table th {
+  background: #3498db;
+  color: #fff;
+  font-weight: 600;
+}
+
+table tr:hover {
+  background: #f9f9f9;
+}
+
+table td button {
+  margin-right: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border-radius: 4px;
+}
+
+table td button:first-of-type {
+  background: #f39c12;
+}
+
+table td button:first-of-type:hover {
+  background: #d35400;
+}
+
+table td button:last-of-type {
+  background: #e74c3c;
+}
+
+table td button:last-of-type:hover {
+  background: #c0392b;
+}
+
+/* Button group at the top */
+.button-group {
+  display: flex;
+  justify-content: center;   /* center buttons horizontally */
+  gap: 1rem;                 /* spacing between buttons */
+  margin-bottom: 20px;
+}
+
+.button-group button {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.button-group button:hover {
+  background: #2980b9;
+}
+
+/* Form wrapper centers the form separately */
+.form-wrapper {
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: flex-start;   /* align near top */
+  min-height: 70vh;
+}
+
+form {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  max-width: 500px;
+  width: 100%;
+}
+
+textarea {
+  width: 98%;
+  padding: 12px 13px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
